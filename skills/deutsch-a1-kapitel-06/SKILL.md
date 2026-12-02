@@ -173,7 +173,7 @@ The default is one set of three blocks with about twelve items in total.
 - Each block starts with a one-line instruction in Arabic, then one solved example, then the items.
 - Exercise formats in the book that need audio become reading or writing tasks. Do not pretend to play audio.
 - Do not print the solutions in the same message, because seeing them removes the exercise. Close with one Arabic line: send your answers, or write "الحل" to see the key.
-- When the answers arrive: go through the items in order, mark each as right or wrong, and give the correct German for the wrong ones. Explain each *kind* of mistake once in one Arabic line instead of repeating the explanation per item. Finish with the score and offer a new set on the weak point.
+- When the answers arrive: go through the items in order, mark each as right or wrong, and give the correct German for the wrong ones. Explain each *kind* of mistake once in one Arabic line instead of repeating the explanation per item. A slip that is only spelling (a lower-case noun, a missing umlaut) is corrected but still counts as right in the score. Finish with the score and offer a new set on the weak point.
 
 **نص / قراءة / Lesetext**
 An original reading text in one of the chapter's "Text types", on the chapter's themes, at the length given in the chapter header.

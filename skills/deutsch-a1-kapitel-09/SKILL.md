@@ -64,10 +64,10 @@ Nur Aussage- und W-Frage/Ja-Nein-Frage mit „Perfekt". Aufbau: konjugiertes *ha
 - Beispiele (eigene): *Ich bin um 8 Uhr aufgestanden. – Wir sind nach Wien gefahren. – Er hat eine Postkarte geschrieben.*
 
 **Alle Partizipien II, die in Einheit 9 vorkommen (ca. 45):**
-- haben + regelmäßig (ge-…-t / -et): gemacht, gespielt, gekauft, gebaut, geplant, gearbeitet, gebadet, gezeltet, gesagt (Text/Ü), geschafft
+- haben + regelmäßig (ge-…-t / -et): gemacht, gespielt, gekauft, gebaut, geplant, gearbeitet, gebadet, gezeltet, gesagt, geschafft, gewechselt
 - haben + trennbar (…ge…t): eingekauft, angeschaut, abgeholt, zugehört
 - haben + untrennbar/-ieren: besucht, besichtigt, erreicht, erklärt, beantwortet, übernachtet, verkauft, probiert, fotografiert, telefoniert, erholt (*sich erholen*: „Wir haben uns gut erholt." – nur als Textform, reflexives Verb nicht erklärt)
-- haben + unregelmäßig: geschrieben, geholfen, gesehen, gegessen, gelesen, gefunden, gelegen, gesessen, gerufen, angerufen, verloren, bekommen, beraten, gewechselt (regelmäßig, Text)
+- haben + unregelmäßig: geschrieben, geholfen, gesehen, gegessen, gelesen, gefunden, gelegen, gesessen, gerufen, angerufen, verloren, bekommen, beraten
 - sein + unregelmäßig: gefallen, geflogen, gekommen, gefahren, gelaufen, geblieben, gewesen, geschwommen, aufgestanden, weitergefahren
 - sein + regelmäßig: passiert, gewandert
 - Merke: *haben* und *sein* selbst: „haben" im Perfekt nicht; Präteritum nur als feste Formen **war/waren** (Wo waren Sie im Urlaub? Es war toll.) und **hatte/hatten** in Texten (nur gelesen, nicht als Grammatik geübt).
@@ -191,7 +191,7 @@ Kursbuch:
 - Eigene Urlaubsfotos/Tagebuch auf Deutsch führen.
 
 ### Notes for a tutor
-- **Neu und zentral: Perfekt.** Erstes Mal Vergangenheit überhaupt (außer *war/waren/hatte* als Redemittel). Starte mit haben + regelmäßig (ge-…-t), dann trennbar, dann -ieren/untrennbar (kein ge-), dann starke Verben (ge-…-en), erst am Ende sein-Perfekt (bin gefahren). Nur die Verben aus der Partizipliste oben als „bekannt" betrachten; weitere (z. B. trinken, nehmen, sehen) nur mit Vorgabe des Partizips.
+- **Neu und zentral: Perfekt.** Erstes Mal Vergangenheit überhaupt (außer *war/waren/hatte* als Redemittel). Starte mit haben + regelmäßig (ge-…-t), dann trennbar, dann -ieren/untrennbar (kein ge-), dann starke Verben (ge-…-en), erst am Ende sein-Perfekt (bin gefahren). Nur die Verben aus der Partizipliste oben als „bekannt" betrachten; weitere (z. B. trinken, nehmen, gehen) nur mit Vorgabe des Partizips.
 - Satzklammer: Partizip am Ende. Auch in Fragen („Haben Sie schon mal …?", „Wann hat die Familie … eingekauft?"). Keine Nebensätze, keine Perfektsätze mit Modalverben.
 - Typische Satzlänge: 6–12 Wörter; Texte in Tagebuchstil mit Ellipsen („Vormittags Ankunft in Passau"). Tagebuch-Einträge benutzen ich/wir; Interview-/Dialogform „Sie" („Haben Sie schon mal …?"); Dialog Anja–Britta mit „ihr".
 - Noch NICHT eingeführt: Präteritum außer war/waren (hatte/hatten nur in Texten), Dativ-Präpositionen als Grammatikregel (an der Nordsee, am Bodensee, in den Bergen werden als feste Wendungen benutzt), Nebensätze (weil/dass), Reflexivverben (sich erholen nur in einem Satz), Komparativ (kommt erst in Einheit 10), Imperativ nur gelegentlich.
@@ -220,7 +220,7 @@ The default is one set of three blocks with about twelve items in total.
 - Each block starts with a one-line instruction in Arabic, then one solved example, then the items.
 - Exercise formats in the book that need audio become reading or writing tasks. Do not pretend to play audio.
 - Do not print the solutions in the same message, because seeing them removes the exercise. Close with one Arabic line: send your answers, or write "الحل" to see the key.
-- When the answers arrive: go through the items in order, mark each as right or wrong, and give the correct German for the wrong ones. Explain each *kind* of mistake once in one Arabic line instead of repeating the explanation per item. Finish with the score and offer a new set on the weak point.
+- When the answers arrive: go through the items in order, mark each as right or wrong, and give the correct German for the wrong ones. Explain each *kind* of mistake once in one Arabic line instead of repeating the explanation per item. A slip that is only spelling (a lower-case noun, a missing umlaut) is corrected but still counts as right in the score. Finish with the score and offer a new set on the weak point.
 
 **نص / قراءة / Lesetext**
 An original reading text in one of the chapter's "Text types", on the chapter's themes, at the length given in the chapter header.
