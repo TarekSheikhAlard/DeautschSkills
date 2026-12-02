@@ -1,0 +1,11 @@
+{
+  "name": "deautsch-skills",
+  "owner": { "name": "TarekSheikhAlard" },
+  "plugins": [
+    {
+      "name": "deutsch-a1",
+      "source": "./",
+      "description": "German A1 tutor skills, one per chapter of the textbook studio d A1, plus review and exam practice."
+    }
+  ]
+}
