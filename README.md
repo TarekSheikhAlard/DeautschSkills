@@ -64,6 +64,9 @@ Claude Skills for learning German at level A1, organised chapter by chapter afte
 | `deutsch-a1-kapitel-11` | Kleidung und Wetter | الملابس، الألوان، الطقس | الصفات بالـ Akkusativ، dieser، es |
 | `deutsch-a1-kapitel-12` | Körper und Gesundheit | الجسم، المرض، عند الطبيب | Imperativ، dürfen، ضمائر الـ Akkusativ |
 | `deutsch-a1-stationen` | Station 1–3 + Anhang | مراجعة عدة فصول، امتحان تجريبي Start Deutsch 1، ملخص قواعد A1، الأفعال الشاذة | — |
+| `deutsch-a1` | مستقلة عن الكتاب | شريك محادثة يومي: جلسات قصيرة (10–15 دقيقة) مع تصحيح فوري وملخص بآخر كل جلسة | منهاج خاص من 15 وحدة |
+
+الـ Skill الأخيرة `deutsch-a1` مو مربوطة بفصول الكتاب: إلها منهاجها الخاص (15 وحدة) وبتشتغل لما تكتب شي متل `يلا ألماني` أو `نحكي ألماني`. لما تذكر رقم فصل من الكتاب، بتشتغل Skill الفصل بدالها.
 
 ## التثبيت
 
@@ -95,6 +98,9 @@ skills/
   deutsch-a1-stationen/
     SKILL.md                       mixed review, mock exam, grammar overview
     references/                    station-1/2/3, modelltest, grammatik, verben
+  deutsch-a1/
+    SKILL.md                       general conversation partner, independent of the book
+    references/syllabus.md         its own 15-unit A1 syllabus
 .claude-plugin/                    plugin and marketplace manifests for Claude Code
 ```
 
